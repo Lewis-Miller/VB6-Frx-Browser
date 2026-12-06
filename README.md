@@ -4,6 +4,11 @@ A pure VB6 utility for browsing, previewing, and exporting binary resources from
 
 It parses the various binary formats VB6 uses to store pictures, icons, ImageLists, PropertyBags, strings, lists, and custom ActiveX data, then lets you view and export them cleanly.
 
+## Download
+
+If you just want to run FRX Browser without compiling from source, grab the latest portable binary release:
+- **[Download Latest Release](https://github.com/Lewis-Miller/VB6-Frx-Browser/releases/latest)**
+
 ## Features
 
 - Open `.vbp`, `.frm`, `.frx`, `.ctl`, `.pag`, `.dsr`, `.ctx`, `.pgx`, `.dsx` files
