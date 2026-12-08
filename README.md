@@ -1,6 +1,6 @@
 # VB6 Frx Browser
 
-A pure VB6 utility for browsing, previewing, and exporting binary resources from Visual Basic 6 form files (`.frm` / `.frx`), projects (`.vbp`), UserControls, Property Pages, and ActiveX Designers.
+A utility for browsing, previewing, and exporting binary resources from Visual Basic 6 form files (`.frm` / `.frx`), projects (`.vbp`), UserControls, Property Pages, and ActiveX Designers.
 
 It parses the various binary formats VB6 uses to store pictures, icons, ImageLists, PropertyBags, strings, lists, and custom ActiveX data, then lets you view and export them cleanly.
 
